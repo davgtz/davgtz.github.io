@@ -61,7 +61,7 @@ papertitle { font-weight: 600; font-size: 100%; }
 
 #header .image.avatar { margin: 0 0 1em 0; width: 8.00em; }
 
-h3, h4, h5, h6 { font-weight: 600; color: #13294B; margin: 0 0 20px; }
+h3, h4, h5, h6 { font-weight: 600; color: #BF5700; margin: 0 0 20px; }
 
 h1 { font-weight: 500; color: #13294B; margin: 0 0 20px; }
 
@@ -143,4 +143,41 @@ footer { width: 232px; float: left; position: fixed; bottom: 30px; -webkit-font-
 
 .bibref { font-size: 70%; margin-top: 10px; margin-left: 0px; display: none; font-family: monospace; }
 
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #0b0f14;
+    color: #e6edf3;
+  }
+
+  a { color: #8ab4f8; }
+  a:hover { color: #a8c7ff; }
+
+  .wrapper {
+    background: transparent; /* or #0b0f14 if wrapper has a background */
+  }
+
+  /* Navbar */
+  .topnav {
+    background: #0f1720;
+    border-bottom: 1px solid #243042;
+  }
+
+  .topnav a { color: #e6edf3; }
+
+  /* Cards / sections if you have them */
+  .paper, .pub, .card, section {
+    background: #0f1720;
+    border-color: #243042;
+  }
+
+  /* Any borders / subtle separators */
+  hr { border-color: #243042; }
+}
+
 /*# sourceMappingURL=style.css.map */
+
+.tools {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  color: #555;
+}

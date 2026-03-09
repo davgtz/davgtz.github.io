@@ -4,11 +4,11 @@ main:
     url: teaching/
     right: true 
 
-  - title: "Services"
-    url: services/
+  - title: "CV"
+    url: /assets/pdfs/CV.pdf
 
-  - title: "Talks"
-    url: talks/
+  - title: "Projects"
+    url: projects/
 
   #- title: "Teaching"
   #  url: ./teaching.html

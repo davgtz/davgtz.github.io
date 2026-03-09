@@ -9,4 +9,7 @@ permalink: /teaching/
 <h2 style="margin: 60px 0px -15px;">Teaching</h2>
 <br>
 
-- Spring 2025: [Concepts of Machine Learning](https://yaoyaoliu.web.illinois.edu/teaching/IS327/) (IS327)
+- **Spring 2025** — ME 314D Dynamics (Teaching Assistant)
+- **Spring 2025** — ME 355K Engineering Vibrations (Teaching Assistant)
+- **Spring 2026** — ME 350R Robot Mechanism Design (Teaching Assistant)
+- **Spring 2026** — ME 355K Engineering Vibrations (Teaching Assistant)

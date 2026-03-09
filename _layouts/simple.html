@@ -30,8 +30,8 @@
     <link rel="apple-touch-icon" sizes="144x144" href="../assets/Illinois/apple-icon-144x144.png">
     <link rel="apple-touch-icon" sizes="152x152" href="../assets/Illinois/apple-icon-152x152.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/Illinois/apple-icon-180x180.png">
-    <link rel="icon" href="../assets/Illinois/favicon.ico">
-    <link rel="manifest" href="../assets/Illinois/manifest.json">
+    <link rel="icon" href="../assets/img/robicon.jpg" type="image/jpg">
+    <!-- <link rel="manifest" href="../assets/Illinois/manifest.json"> -->
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="../assets/Illinois/ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
@@ -82,9 +82,11 @@
   <body>
     
     <div class="topnav">
-
-      <a href="{{ site.affiliation_link }}"><img width="120" src="../{{ site.affiliation_logo }}"></a>
-
+      {% if site.affiliation_logo %}
+      <a href="{{ site.affiliation_link }}">
+        <img width="120" src="../{{ site.affiliation_logo }}">
+      </a>
+      {% endif %}
       <div id="myLinks">
       {% include navigation.md %}
       </div>

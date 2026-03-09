@@ -1,0 +1,41 @@
+main:
+  - title: "Learning Task-Optimal Safe Actions in Risk-Aware Reinforcement Learning"
+    venue: "Robotics / Safe Deep RL"
+    venue_short: "Safe Deep RL"
+    image: "/assets/img/projects/recoveryrl_teaser.png"
+    video: "/assets/videos/SafeTaskPerformance.mp4"   # optional; if present it will show video instead of image
+    tools: "Python, PyTorch, Robosuite"
+    notes: "In progress"
+    description: >
+      This project investigates how to improve task performance in safe reinforcement learning systems 
+      that rely on recovery policies and learned risk critics. Standard approaches penalize risky actions 
+      but often fail to guide the policy toward productive alternatives. I explore methods that allow 
+      the agent to maximize task reward while restricting actions to those predicted to be safe, effectively
+       learning task-optimal safe behaviors. The resulting policy maintains safety without becoming overly conservative.
+
+  - title: "Safe Semantic Manipulation with Control Barrier Functions"
+    venue: "Robot Learning and Control Project Course, Technical University of Munich — Prof. Dr. Angela Schoellig (2023)"
+    venue_short: "Robot Learning"
+    image: "/assets/img/projects/another.png"
+    video: "/assets/videos/RLaCPCFinal.mp4"
+    pdf: "/assets/pdfs/SafeSemanticManipulationReport.pdf"
+    tools: "Python, Isaac Sim, CBF, CVXPy, Scene Graph Generation, spaCy/word2vec"
+    description: >
+      Developed a framework for <strong> semantically safe robotic manipulation </strong> that integrates
+      <strong> scene understanding </strong>, and <strong> motion planning </strong>. The framework leverages <strong> scene graph
+      generation </strong> and <strong> word embeddings </strong> to infer semantic relationships between objects,
+      and employs <strong> Control Barrier Functions (CBFs) with quadratic programming (QP) </strong> to generate
+      collision- and hazard-aware trajectories. The approach was evaluated in
+      Isaac Sim with a Franka Panda robot performing pick-and-place tasks.
+
+  - title: "Learning to play Haxball"
+    venue: "Applied Reinforcement Learning Course, Technical University of Munich — Prof. Dr. Hao Shen (2023)"
+    venue_short: "Reinforcement Learning"
+    video: "/assets/videos/LearningToPlayHaxBall.mp4"
+    tools: "C++, CMake"
+    description: >
+      Implemented multiple reinforcement learning agents for the HaxBall game and analyzed
+      how different state representations affect learning performance. The project
+      compared Q-Learning, SARSA, and TD-Learning with linear function
+      approximation under different discretization schemes and reward structures,
+      providing insights into how modeling decisions influence policy learning.
