@@ -4,8 +4,8 @@ main:
     url: teaching/
     right: true 
 
-  - title: "CV"
-    url: /assets/pdfs/CV.pdf
+  # - title: "CV"
+  #   url: /assets/pdfs/CV.pdf
 
   - title: "Projects"
     url: projects/
